@@ -247,7 +247,7 @@ QList<cv::Mat*> ImageDecoder::yuv444(const QString &yuvfilename,int W, int H, in
         cv::Mat *rgbImg = new cv::Mat;
         yuvImg.create(H, W, CV_8UC3);
         out.readRawData((char *)yuvImg.data,W*H*3);
-        cvtColor(yuvImg, *rgbImg, cv::COLOR_YUV2RGB);
+        cvtColor(yuvImg, *rgbImg, cv::COLOR_YUV2BGR);
         totalframe--;
         rgbImglist.insert(rgbImglist.constEnd(), rgbImg);
     }
