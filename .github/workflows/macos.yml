@@ -72,7 +72,7 @@ jobs:
           /Volumes/YUVviewer/YUVviewer.app/Contents/MacOS/YUVviewer --version
 
   macos_arm64:
-    runs-on: macos-14
+    runs-on: macos-15
 
     steps:
       - uses: actions/checkout@v7
