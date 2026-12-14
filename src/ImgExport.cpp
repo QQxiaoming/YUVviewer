@@ -158,7 +158,7 @@ void ImgExport::export_yuv(QImage *Img, const QString &sequence, const QString &
                 cvtColor(rgbImg, yuvImg, cv::COLOR_RGB2YUV_I420);
                 save.write((const char *)yuvImg.data,Img->height()*Img->width()*3/2);
             } else if(sequence == "4:4:4") {
-                cvtColor(rgbImg, yuvImg, cv::COLOR_RGB2YUV);
+                cvtColor(rgbImg, yuvImg, cv::COLOR_BGR2YUV);
                 save.write((const char *)yuvImg.data,Img->height()*Img->width()*3);
             } else if(sequence == "nv12") {
                 cvtColor(rgbImg, yuvImg, cv::COLOR_RGB2YUV_YV12);
